@@ -114,7 +114,7 @@ const CHARS: &[char] = &[
 ];
 
 pub const RENDEZVOUS_SERVERS: &[&str] = &["rust.bowei.store"];
-pub const RS_PUB_KEY: &str = "YOXlI0V6JVVkI6yMu53JaYd6Zo4ypMQ0tvjtBDv+mYs=";
+pub const RS_PUB_KEY: &str = "VzOA57DqKdedxrZLPOtuUYUMOMvZ8nFhtk33VvRSBNw=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
